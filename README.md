@@ -43,7 +43,7 @@ Dual-role JWT authentication portal supporting Lawyer and Client sign-in with li
 
 ---
 
-## ✨ Feature Highlights
+## Feature Highlights
 
 | Feature | Details |
 |---------|---------|
