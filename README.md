@@ -76,7 +76,7 @@ Dual-role JWT authentication portal supporting Lawyer and Client sign-in with li
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 CaseFlow/
