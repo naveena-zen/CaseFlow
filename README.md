@@ -11,7 +11,7 @@
 
 ---
 
-## 📸 Platform Screenshots & Visual Tour
+## Platform Screenshots & Visual Tour
 
 ### 1. Lawyer Analytics & Case Operations Dashboard
 Interactive dashboard featuring real-time case distribution metrics (Chart.js doughnut breakdown), upcoming statutory deadlines (14-day window), case search, status filtering, and paginated case records.
