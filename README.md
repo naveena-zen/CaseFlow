@@ -140,7 +140,7 @@ CaseFlow/
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 - **Node.js** ≥ 18.0.0
