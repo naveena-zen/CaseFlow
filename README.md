@@ -62,7 +62,7 @@ Dual-role JWT authentication portal supporting Lawyer and Client sign-in with li
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
