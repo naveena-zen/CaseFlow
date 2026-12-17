@@ -186,7 +186,7 @@ npm start
 
 ---
 
-## 🧪 Automated Testing
+## Automated Testing
 
 CaseFlow comes with a comprehensive integration test suite using **Jest** and **Supertest**. Tests run against an isolated, zero-dependency in-memory MongoDB server (`mongodb-memory-server`), ensuring zero pollution of production or development databases.
 
