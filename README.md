@@ -211,7 +211,7 @@ npm run test:coverage
 
 ---
 
-## 🔌 API Endpoints Reference
+## API Endpoints Reference
 
 ### Authentication
 | Method | Route | Access | Description |
