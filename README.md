@@ -249,7 +249,7 @@ npm run test:coverage
 
 ---
 
-## 🏛️ Architecture & Security Model
+## Architecture & Security Model
 
 For complete architectural specifications, refer to **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**:
 - High-level architecture diagram (Mermaid)
